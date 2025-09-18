@@ -1,0 +1,26 @@
+
+{
+  "name": "nas-access-api",
+  "version": "1.0.0",
+  "description": "API server for managing NAS SMB access via IP whitelisting",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "dotenv": "^16.3.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  },
+  "keywords": [
+    "nas",
+    "smb",
+    "api",
+    "access-control"
+  ],
+  "author": "",
+  "license": "MIT"
+}
